@@ -4,22 +4,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pricing Plans — HTML version</title>
-    <!-- Preconnect to Google Fonts for faster font loading -->
+
+    <!-- Fonts: open the connection early so Inter starts loading sooner -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <!-- Inter: weights 400, 500, 600, 700 -->
+
+    <!-- Fonts: Inter, weights 400, 500, 600, and 700 -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <!-- Main stylesheet for layout and components -->
+
+    <!-- Styles: all layout, type, and color rules live in styles.css -->
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- Top banner: indicates this is the static HTML version -->
+    <!-- Banner: labels this page as the static HTML version -->
     <p class="page-label"><strong>HTML version</strong> — static markup</p>
 
-    <!-- Pricing cards wrapper: horizontal flex, centered -->
+    <!-- Pricing row: three cards, side by side and centered -->
     <div class="cards-container">
-        <!-- Card 1: Hobby tier (free) -->
+
+        <!-- Hobby: free plan, light button -->
         <div class="card">
+            <!-- Plan name, price, and what is included -->
             <div class="card-top">
                 <h3 class="card-title">Hobby</h3>
                 <p class="card-price">
@@ -27,6 +32,7 @@
                 </p>
                 <div class="card-content">
                     <p class="includes-text">Includes:</p>
+                    <!-- Each row is a checkmark plus one feature -->
                     <ul class="features-list">
                         <li>
                             <span class="checkmark">✓</span>
@@ -43,13 +49,15 @@
                     </ul>
                 </div>
             </div>
+            <!-- Light button. "secondary" uses the default button style -->
             <button class="download-button secondary">Download</button>
         </div>
 
-        <!-- Card 2: Pro tier (paid, primary CTA) -->
+        <!-- Pro: paid plan, dark button -->
         <div class="card">
             <div class="card-top">
                 <h3 class="card-title">Pro</h3>
+                <!-- Amount and "/mo." sit on one line -->
                 <p class="card-price">
                     <span class="card-price-amount">$20</span>
                     <span class="card-price-period">/mo.</span>
@@ -76,10 +84,11 @@
                     </ul>
                 </div>
             </div>
+            <!-- Dark button. "primary" is the main call to action -->
             <button class="download-button primary">Get Pro</button>
         </div>
 
-        <!-- Card 3: Enterprise tier (custom pricing, primary CTA) -->
+        <!-- Enterprise: custom price, dark button -->
         <div class="card">
             <div class="card-top">
                 <h3 class="card-title">Enterprise</h3>
